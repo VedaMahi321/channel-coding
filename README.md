@@ -1,6 +1,6 @@
 # Channel coding
 
-[![checks](https://github.com/VedaMahi321/channel-coding/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/channel-coding/actions/workflows/checks.yml)
+[![checks](https://github.com/VedaMahi321/channel-coding/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/channel-coding/actions/workflows/checks.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416830.svg)](https://doi.org/10.5281/zenodo.25416830)
 
 Three error-correcting codes built from their definitions, a block code, a convolutional code and an LDPC code,
 each checked against a closed-form result. Every check is implemented twice, in Python
